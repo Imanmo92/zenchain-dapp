@@ -1,0 +1,83 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  display: flex;
+  background: #f8f9fa;
+  color: #333;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 220px;
+  background: #fff;
+  border-right: 1px solid #e5e5e5;
+  padding: 20px;
+  height: 100vh;
+}
+
+.logo {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.logo img {
+  max-width: 120px;
+  height: auto;
+}
+
+.menu {
+  list-style: none;
+}
+
+.menu li {
+  margin: 15px 0;
+  cursor: pointer;
+  color: #555;
+  padding: 8px;
+  border-radius: 6px;
+  transition: background 0.3s;
+}
+
+.menu li:hover {
+  background: #f0f0f0;
+}
+
+.menu li.active {
+  font-weight: bold;
+  color: #4caf50;
+}
+
+/* Main */
+.main {
+  flex: 1;
+  padding: 20px;
+}
+
+.section {
+  padding: 20px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+.hidden {
+  display: none;
+}
+
+button {
+  margin: 10px 5px 10px 0;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+#connectBtn { background: #4caf50; color: #fff; }
+#faucetBtn { background: #2196f3; color: #fff; }
+#gmBtn { background: #ff9800; color: #fff; }

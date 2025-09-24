@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>ZenChain DApp</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <div class="logo">
+      <img src="logo.png" alt="ZenChain Logo">
+    </div>
+    <ul class="menu">
+      <li id="gm" class="active" onclick="showSection('gmSection')">GM</li>
+      <li id="liquidity" onclick="showSection('liquiditySection')">Liquidity</li>
+      <li id="swap" onclick="showSection('swapSection')">Swap</li>
+      <li id="staking" onclick="showSection('stakingSection')">Staking</li>
+      <li id="bridge" onclick="showSection('bridgeSection')">Bridge</li>
+    </ul>
+  </div>
+
+  <!-- Main content -->
+  <div class="main">
+    <!-- GM Section -->
+    <div id="gmSection" class="section">
+      <h2>GM Section</h2>
+      <button id="connectBtn" onclick="connectWallet()">Connect Wallet</button>
+      <button id="faucetBtn" onclick="getFaucet()">Get Test Tokens</button>
+      <button id="gmBtn" onclick="sendGM()">Send GM</button>
+      <p id="gmTimer"></p>
+
+      <h3>Total GMs:</h3>
+      <p id="totalGMs">0</p>
+
+      <h3>Latest GMs:</h3>
+      <ul id="gmList"></ul>
+    </div>
+
+    <!-- Other Sections -->
+    <div id="liquiditySection" class="section hidden">
+      <h2>Liquidity Section</h2>
+      <p>Coming soon...</p>
+    </div>
+
+    <div id="swapSection" class="section hidden">
+      <h2>Sw
